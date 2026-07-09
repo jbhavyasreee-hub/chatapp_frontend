@@ -2,7 +2,7 @@ import gradio as gr
 import requests
 import os
 
-FASTAPI_URL = "https://chatapp-backend-3-o5po.onrender.com"
+FASTAPI_URL = "https://chatapp-backend-3-o5po.onrender.com/chat"
 
 def chat(message):
     response = requests.post(
